@@ -1,0 +1,36 @@
+*{
+    background: linear-gradient(to left,pink,white);
+    padding: 5px;
+}
+.heading {
+            
+            
+            margin: 40px;
+            color: #333;
+            
+} 
+.heading li{
+    font-size: 20px;
+}   
+
+.two{
+
+    color:black;
+    margin-left: 20px;
+  
+}
+.three{
+    font-size: 20px;
+    color:black;
+    margin-left: 20px;
+  
+}
+.ul li{
+    font-size: 20px;
+}
+h1{
+    text-align: center;
+}
+.one, .two, .three li{
+    margin-left: 50px;
+}
